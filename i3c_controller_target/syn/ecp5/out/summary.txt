@@ -1,0 +1,4 @@
+i3c_controller_apb fmax_MHz=106.09 FF=805 COMB=3168
+i3c_controller_axil fmax_MHz=110.01 FF=841 COMB=3565
+i3c_target_apb fmax_MHz=119.52 FF=491 COMB=1778
+i3c_target_axil fmax_MHz=119.39 FF=527 COMB=1850

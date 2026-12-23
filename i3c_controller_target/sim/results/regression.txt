@@ -1,0 +1,12 @@
+PASS controller_apb_100 SUM;tb_controller;583;0
+PASS controller_axil_133 SUM;tb_controller;584;0
+PASS controller_axil_200 SUM;tb_controller;584;0
+PASS hostbus SUM;tb_hostbus;148;0
+PASS random_1 SUM;tb_random;7;0
+PASS random_2 SUM;tb_random;7;0
+PASS random_3 SUM;tb_random;7;0
+PASS target_apb_100 SUM;tb_target;492;0
+PASS target_axil_200 SUM;tb_target;493;0
+PASS target_minimum_axil_100 SUM;tb_target;56;0
+PASS target_reduced_apb_160 SUM;tb_target;450;0
+PASS target_reduced_axil_125 SUM;tb_target;451;0

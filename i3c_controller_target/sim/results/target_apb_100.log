@@ -1,0 +1,517 @@
+TC;TC_T01_reset_and_registers;0 fs
+CHK;I3C-CT-REQ-002;PASS;TC_T01_reset_and_registers;outputs passive in reset
+CHK;I3C-CT-REQ-308;PASS;TC_T01_reset_and_registers;ID
+CHK;I3C-CT-REQ-308;PASS;TC_T01_reset_and_registers;VERSION
+CHK;I3C-CT-REQ-006;PASS;TC_T01_reset_and_registers;PID low from generic
+CHK;I3C-CT-REQ-006;PASS;TC_T01_reset_and_registers;PID high from generic
+CHK;I3C-CT-REQ-006;PASS;TC_T01_reset_and_registers;address, DCR, BCR from generics
+CHK;I3C-CT-REQ-006;PASS;TC_T01_reset_and_registers;MWL and MRL from generics
+CHK;I3C-CT-REQ-309;PASS;TC_T01_reset_and_registers;disabled after reset
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;write to read-only register refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;unmapped read refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;unmapped write refused
+CHK;I3C-CT-REQ-302;PASS;TC_T01_reset_and_registers;unmapped read refused, last word
+CHK;I3C-CT-REQ-300;PASS;TC_T01_reset_and_registers;IBI_CFG read back
+CHK;I3C-CT-REQ-300;PASS;TC_T01_reset_and_registers;IBI_CFG read back, inverted
+CHK;I3C-CT-REQ-300;PASS;TC_T01_reset_and_registers;payload read back
+CHK;I3C-CT-REQ-304;PASS;TC_T01_reset_and_registers;IRQ_ENABLE read back
+CHK;I3C-CT-REQ-301;PASS;TC_T01_reset_and_registers;register access over APB
+CHK;I3C-CT-REQ-306;PASS;TC_T01_reset_and_registers;empty RXDATA
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX FIFO accepts byte
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;write to full TX FIFO refused
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX_FULL
+CHK;I3C-CT-REQ-305;PASS;TC_T01_reset_and_registers;TX level 16
+CHK;I3C-CT-REQ-307;PASS;TC_T01_reset_and_registers;TX flush
+TC;TC_T02_disabled;2615000000 fs
+CHK;I3C-CT-REQ-309;PASS;TC_T02_disabled;no ACK while disabled
+TC;TC_T03_legacy_i2c;25515000000 fs
+CHK;I3C-CT-REQ-101;PASS;TC_T03_legacy_i2c;static address acknowledged
+CHK;I3C-CT-REQ-101;PASS;TC_T03_legacy_i2c;data acknowledged
+CHK;I3C-CT-REQ-101;PASS;TC_T03_legacy_i2c;first byte
+CHK;I3C-CT-REQ-101;PASS;TC_T03_legacy_i2c;second byte
+CHK;I3C-CT-REQ-101;PASS;TC_T03_legacy_i2c;end of message
+CHK;I3C-CT-REQ-304;PASS;TC_T03_legacy_i2c;RX_MSG flag
+CHK;I3C-CT-REQ-304;PASS;TC_T03_legacy_i2c;flags cleared
+CHK;I3C-CT-REQ-102;PASS;TC_T03_legacy_i2c;read acknowledged
+CHK;I3C-CT-REQ-102;PASS;TC_T03_legacy_i2c;first read byte
+CHK;I3C-CT-REQ-102;PASS;TC_T03_legacy_i2c;second read byte
+CHK;I3C-CT-REQ-102;PASS;TC_T03_legacy_i2c;FF after the last byte
+CHK;I3C-CT-REQ-102;PASS;TC_T03_legacy_i2c;TX_END flag
+CHK;I3C-CT-REQ-108;PASS;TC_T03_legacy_i2c;I2C read without data refused
+CHK;I3C-CT-REQ-113;PASS;TC_T03_legacy_i2c;other address ignored
+TC;TC_T04_spike_filter;201315000000 fs
+CHK;I3C-CT-REQ-009;PASS;TC_T04_spike_filter;byte with SCL spike
+CHK;I3C-CT-REQ-009;PASS;TC_T04_spike_filter;one end only
+CHK;I3C-CT-REQ-009;PASS;TC_T04_spike_filter;SDA spike is no STOP
+TC;TC_T05_i2c_backpressure;239785000000 fs
+CHK;I3C-CT-REQ-109;PASS;TC_T05_i2c_backpressure;fifteenth byte accepted
+CHK;I3C-CT-REQ-109;PASS;TC_T05_i2c_backpressure;byte without room refused
+CHK;I3C-CT-REQ-109;PASS;TC_T05_i2c_backpressure;RX_OVF flag
+CHK;I3C-CT-REQ-307;PASS;TC_T05_i2c_backpressure;RX flush
+TC;TC_T10_entdaa;548885000000 fs
+CHK;I3C-CT-REQ-120;PASS;TC_T10_entdaa;7E/R acknowledged
+CHK;I3C-CT-REQ-120;PASS;TC_T10_entdaa;lowest PID wins
+CHK;I3C-CT-REQ-120;PASS;TC_T10_entdaa;BCR and DCR follow
+CHK;I3C-CT-REQ-120;PASS;TC_T10_entdaa;address acknowledged
+CHK;I3C-CT-REQ-120;PASS;TC_T10_entdaa;address stored
+CHK;I3C-CT-REQ-121;PASS;TC_T10_entdaa;loser takes part again
+CHK;I3C-CT-REQ-121;PASS;TC_T10_entdaa;second PID
+CHK;I3C-CT-REQ-120;PASS;TC_T10_entdaa;nobody left
+CHK;I3C-CT-REQ-121;PASS;TC_T10_entdaa;loser gets the second address
+CHK;I3C-CT-REQ-120;PASS;TC_T10_entdaa;DA_CHANGE flag
+TC;TC_T11_entdaa_errors;615725000000 fs
+CHK;I3C-CT-REQ-125;PASS;TC_T11_entdaa_errors;RSTDAA clears the address
+CHK;I3C-CT-REQ-153;PASS;TC_T11_entdaa_errors;wrong parity refused
+CHK;I3C-CT-REQ-153;PASS;TC_T11_entdaa_errors;TE3 flag
+CHK;I3C-CT-REQ-153;PASS;TC_T11_entdaa_errors;takes part again
+CHK;I3C-CT-REQ-126;PASS;TC_T11_entdaa_errors;reserved address refused
+CHK;I3C-CT-REQ-154;PASS;TC_T11_entdaa_errors;wrong header during ENTDAA refused
+CHK;I3C-CT-REQ-154;PASS;TC_T11_entdaa_errors;TE4 flag
+CHK;I3C-CT-REQ-154;PASS;TC_T11_entdaa_errors;7E/W during ENTDAA refused
+CHK;I3C-CT-REQ-154;PASS;TC_T11_entdaa_errors;TE4 flag after 7E/W
+CHK;I3C-CT-REQ-154;PASS;TC_T11_entdaa_errors;recovers at the next 7E/R
+CHK;I3C-CT-REQ-154;PASS;TC_T11_entdaa_errors;address accepted after errors
+CHK;I3C-CT-REQ-120;PASS;TC_T11_entdaa_errors;STOP leaves ENTDAA
+CHK;I3C-CT-REQ-125;PASS;TC_T11_entdaa_errors;RSTDAA after ENTDAA
+CHK;I3C-CT-REQ-008;PASS;TC_T11_entdaa_errors;STOP inside ENTDAA recovers
+TC;TC_T12_static_assignment;700265000000 fs
+CHK;I3C-CT-REQ-126;PASS;TC_T12_static_assignment;SETDASA with reserved address ignored
+CHK;I3C-CT-REQ-122;PASS;TC_T12_static_assignment;SETDASA to another device ignored
+CHK;I3C-CT-REQ-122;PASS;TC_T12_static_assignment;SETDASA acknowledged
+CHK;I3C-CT-REQ-122;PASS;TC_T12_static_assignment;SETDASA address stored
+CHK;I3C-CT-REQ-122;PASS;TC_T12_static_assignment;SETDASA ignored once assigned
+CHK;I3C-CT-REQ-124;PASS;TC_T12_static_assignment;SETNEWDA changes the address
+CHK;I3C-CT-REQ-126;PASS;TC_T12_static_assignment;SETNEWDA with reserved address ignored
+CHK;I3C-CT-REQ-103;PASS;TC_T12_static_assignment;static address off once assigned
+CHK;I3C-CT-REQ-123;PASS;TC_T12_static_assignment;SETAASA ignored once assigned
+CHK;I3C-CT-REQ-123;PASS;TC_T12_static_assignment;SETAASA takes the static address
+TC;TC_T20_private_write;753405000000 fs
+CHK;I3C-CT-REQ-100;PASS;TC_T20_private_write;7E/W acknowledged
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;address acknowledged
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;byte 00
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;byte FF
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;byte A5
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;end of message
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;nothing else
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;without 7E header
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;message 1
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;repeated START ends message 1
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;message 2
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;message 2 ends
+CHK;I3C-CT-REQ-113;PASS;TC_T20_private_write;other address ignored
+CHK;I3C-CT-REQ-113;PASS;TC_T20_private_write;foreign data ignored
+CHK;I3C-CT-REQ-112;PASS;TC_T20_private_write;ACK driven
+CHK;I3C-CT-REQ-112;PASS;TC_T20_private_write;ACK released while SCL is high
+CHK;I3C-CT-REQ-104;PASS;TC_T20_private_write;empty message
+TC;TC_T21_write_burst;807305000000 fs
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst byte
+CHK;I3C-CT-REQ-005;PASS;TC_T21_write_burst;burst end
+TC;TC_T22_write_errors;938165000000 fs
+CHK;I3C-CT-REQ-152;PASS;TC_T22_write_errors;byte before the error
+CHK;I3C-CT-REQ-152;PASS;TC_T22_write_errors;message marked damaged
+CHK;I3C-CT-REQ-152;PASS;TC_T22_write_errors;bytes after the error dropped
+CHK;I3C-CT-REQ-152;PASS;TC_T22_write_errors;TE2 flag
+CHK;I3C-CT-REQ-404;PASS;TC_T22_write_errors;error counter
+CHK;I3C-CT-REQ-404;PASS;TC_T22_write_errors;error counter cleared
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;RX_OVF flag
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;write refused while full
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;stored byte intact
+CHK;I3C-CT-REQ-109;PASS;TC_T22_write_errors;overflow marked
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;byte within MWL
+CHK;I3C-CT-REQ-110;PASS;TC_T22_write_errors;MWL overrun marked
+TC;TC_T30_private_read;988355000000 fs
+CHK;I3C-CT-REQ-108;PASS;TC_T30_private_read;read without data refused
+CHK;I3C-CT-REQ-105;PASS;TC_T30_private_read;read acknowledged
+CHK;I3C-CT-REQ-105;PASS;TC_T30_private_read;byte 1, T=1
+CHK;I3C-CT-REQ-105;PASS;TC_T30_private_read;byte 2, T=1
+CHK;I3C-CT-REQ-106;PASS;TC_T30_private_read;last byte, T=0
+CHK;I3C-CT-REQ-105;PASS;TC_T30_private_read;TX_END flag
+CHK;I3C-CT-REQ-106;PASS;TC_T30_private_read;T=0 when the FIFO runs empty
+CHK;I3C-CT-REQ-107;PASS;TC_T30_private_read;byte before abort
+CHK;I3C-CT-REQ-107;PASS;TC_T30_private_read;header after abort
+CHK;I3C-CT-REQ-107;PASS;TC_T30_private_read;no byte lost by the abort
+CHK;I3C-CT-REQ-107;PASS;TC_T30_private_read;stream continues
+CHK;I3C-CT-REQ-107;PASS;TC_T30_private_read;stream ends
+CHK;I3C-CT-REQ-111;PASS;TC_T30_private_read;below MRL
+CHK;I3C-CT-REQ-111;PASS;TC_T30_private_read;MRL ends the read
+TC;TC_T32_no_limit;1038575000000 fs
+CHK;I3C-CT-REQ-110;PASS;TC_T32_no_limit;MWL 0: byte 1
+CHK;I3C-CT-REQ-110;PASS;TC_T32_no_limit;MWL 0: byte 65535
+CHK;I3C-CT-REQ-110;PASS;TC_T32_no_limit;MWL 0: beyond the counter range
+CHK;I3C-CT-REQ-110;PASS;TC_T32_no_limit;MWL 0: no overrun
+CHK;I3C-CT-REQ-111;PASS;TC_T32_no_limit;MRL 0: no limit
+CHK;I3C-CT-REQ-111;PASS;TC_T32_no_limit;MRL 0: beyond the counter range
+TC;TC_T31_read_stall_and_monitor;1067935000000 fs
+CHK;I3C-CT-REQ-160;PASS;TC_T31_read_stall_and_monitor;still driving after 90 us
+CHK;I3C-CT-REQ-160;PASS;TC_T31_read_stall_and_monitor;SDA released after 100 us
+CHK;I3C-CT-REQ-160;PASS;TC_T31_read_stall_and_monitor;STALL flag
+CHK;I3C-CT-REQ-156;PASS;TC_T31_read_stall_and_monitor;stops driving after a mismatch
+CHK;I3C-CT-REQ-156;PASS;TC_T31_read_stall_and_monitor;TE6 flag
+TC;TC_T40_get_ccc;1184055000000 fs
+CHK;I3C-CT-REQ-134;PASS;TC_T40_get_ccc;GETPID
+CHK;I3C-CT-REQ-134;PASS;TC_T40_get_ccc;GETBCR
+CHK;I3C-CT-REQ-134;PASS;TC_T40_get_ccc;GETDCR
+CHK;I3C-CT-REQ-132;PASS;TC_T40_get_ccc;GETMWL default
+CHK;I3C-CT-REQ-133;PASS;TC_T40_get_ccc;GETMRL default
+CHK;I3C-CT-REQ-132;PASS;TC_T40_get_ccc;SETMWL broadcast
+CHK;I3C-CT-REQ-133;PASS;TC_T40_get_ccc;SETMRL broadcast
+CHK;I3C-CT-REQ-133;PASS;TC_T40_get_ccc;SETMRL direct
+CHK;I3C-CT-REQ-132;PASS;TC_T40_get_ccc;incomplete SETMWL has no effect
+CHK;I3C-CT-REQ-132;PASS;TC_T40_get_ccc;surplus SETMWL bytes ignored
+CHK;I3C-CT-REQ-133;PASS;TC_T40_get_ccc;surplus SETMRL bytes ignored
+CHK;I3C-CT-REQ-135;PASS;TC_T40_get_ccc;GETSTATUS activity state and pending interrupt
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS2 broadcast
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS3 direct
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS1 direct
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS0 broadcast
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS1 broadcast
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS3 broadcast
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS2 direct
+CHK;I3C-CT-REQ-131;PASS;TC_T40_get_ccc;ENTAS0 direct
+CHK;I3C-CT-REQ-136;PASS;TC_T40_get_ccc;GETMXDS
+CHK;I3C-CT-REQ-137;PASS;TC_T40_get_ccc;GETCAPS
+CHK;I3C-CT-REQ-139;PASS;TC_T40_get_ccc;GETACCCR refused
+CHK;I3C-CT-REQ-139;PASS;TC_T40_get_ccc;GETXTIME refused
+CHK;I3C-CT-REQ-139;PASS;TC_T40_get_ccc;unsupported broadcast ignored
+CHK;I3C-CT-REQ-139;PASS;TC_T40_get_ccc;unsupported defining byte refused
+CHK;I3C-CT-REQ-134;PASS;TC_T40_get_ccc;second address of a direct CCC
+CHK;I3C-CT-REQ-134;PASS;TC_T40_get_ccc;GETDCR as second address
+CHK;I3C-CT-REQ-134;PASS;TC_T40_get_ccc;next CCC after repeated START
+TC;TC_T41_events;1442005000000 fs
+CHK;I3C-CT-REQ-130;PASS;TC_T41_events;events enabled by default
+CHK;I3C-CT-REQ-130;PASS;TC_T41_events;DISEC broadcast
+CHK;I3C-CT-REQ-130;PASS;TC_T41_events;surplus ENEC byte ignored
+CHK;I3C-CT-REQ-130;PASS;TC_T41_events;ENEC direct, interrupt
+CHK;I3C-CT-REQ-130;PASS;TC_T41_events;ENEC broadcast, Hot-Join
+CHK;I3C-CT-REQ-130;PASS;TC_T41_events;DISEC direct, Hot-Join
+CHK;I3C-CT-REQ-130;PASS;TC_T41_events;DISEC leaves a disabled event disabled
+TC;TC_T42_ccc_errors;1485395000000 fs
+CHK;I3C-CT-REQ-155;PASS;TC_T42_ccc_errors;GET with write direction refused
+CHK;I3C-CT-REQ-155;PASS;TC_T42_ccc_errors;TE5 flag
+CHK;I3C-CT-REQ-155;PASS;TC_T42_ccc_errors;SET with read direction refused
+CHK;I3C-CT-REQ-155;PASS;TC_T42_ccc_errors;TE5 flag
+CHK;I3C-CT-REQ-135;PASS;TC_T42_ccc_errors;protocol error reported
+CHK;I3C-CT-REQ-135;PASS;TC_T42_ccc_errors;protocol error cleared by GETSTATUS
+CHK;I3C-CT-REQ-152;PASS;TC_T42_ccc_errors;SETMWL with parity error has no effect
+CHK;I3C-CT-REQ-152;PASS;TC_T42_ccc_errors;TE2 flag in CCC
+CHK;I3C-CT-REQ-151;PASS;TC_T42_ccc_errors;TE1 flag
+CHK;I3C-CT-REQ-151;PASS;TC_T42_ccc_errors;silent after TE1
+CHK;I3C-CT-REQ-151;PASS;TC_T42_ccc_errors;a STOP does not recover TE1
+CHK;I3C-CT-REQ-151;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE1
+CHK;I3C-CT-REQ-151;PASS;TC_T42_ccc_errors;damaged RSTDAA not executed
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;header one bit off refused
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;TE0 flag
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;silent after TE0
+CHK;I3C-CT-REQ-150;PASS;TC_T42_ccc_errors;HDR Exit Pattern recovers TE0
+CHK;I3C-CT-REQ-157;PASS;TC_T42_ccc_errors;55 us are not enough
+CHK;I3C-CT-REQ-157;PASS;TC_T42_ccc_errors;60 us of quiet bus
+CHK;I3C-CT-REQ-158;PASS;TC_T42_ccc_errors;silent in HDR mode
+CHK;I3C-CT-REQ-158;PASS;TC_T42_ccc_errors;quiet time does not end HDR mode
+CHK;I3C-CT-REQ-158;PASS;TC_T42_ccc_errors;HDR Exit Pattern ends HDR mode
+CHK;I3C-CT-REQ-158;PASS;TC_T42_ccc_errors;three edges do not end HDR mode
+TC;TC_T50_target_reset;1810030000000 fs
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;first pattern: peripheral reset
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;address kept by peripheral reset
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;second pattern: whole target
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;address cleared by whole-target reset
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;RST_PERIPH flag
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;RST_CHIP flag
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;GETSTATUS stops the escalation
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;RSTACT 00: no reset
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;RSTACT 01: peripheral reset
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;RSTACT forgotten at the next START
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;12 edges are no reset pattern
+CHK;I3C-CT-REQ-159;PASS;TC_T50_target_reset;SCL pulse breaks the pattern
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;peripheral reset time
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;whole-target reset time
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;unknown RSTACT byte: default action
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;direct RSTACT acknowledged
+CHK;I3C-CT-REQ-138;PASS;TC_T50_target_reset;direct RSTACT 02: whole target
+TC;TC_T60_ibi;1950680000000 fs
+CHK;I3C-CT-REQ-140;PASS;TC_T60_ibi;START request after 1 us of free bus
+CHK;I3C-CT-REQ-140;PASS;TC_T60_ibi;address and R
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;mandatory byte
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;payload byte
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;payload byte
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;payload byte
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;payload byte
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;T=0 after the payload
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;IBI_DONE flag
+CHK;I3C-CT-REQ-304;PASS;TC_T60_ibi;interrupt output
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;request accepted
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;request cleared
+CHK;I3C-CT-REQ-304;PASS;TC_T60_ibi;interrupt output cleared
+CHK;I3C-CT-REQ-143;PASS;TC_T60_ibi;refusal reported
+CHK;I3C-CT-REQ-143;PASS;TC_T60_ibi;IBI_DONE flag after refusal
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;below the IBI limit
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;SETMRL limits the payload
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;done after abort
+CHK;I3C-CT-REQ-142;PASS;TC_T60_ibi;abort counts as accepted
+CHK;I3C-CT-REQ-160;PASS;TC_T60_ibi;payload released after stall
+CHK;I3C-CT-REQ-160;PASS;TC_T60_ibi;STALL flag in IBI
+TC;TC_T61_ibi_arbitration;2123825000000 fs
+CHK;I3C-CT-REQ-141;PASS;TC_T61_ibi_arbitration;request wins over 7E
+CHK;I3C-CT-REQ-141;PASS;TC_T61_ibi_arbitration;own address with W: target yields and acknowledges
+CHK;I3C-CT-REQ-141;PASS;TC_T61_ibi_arbitration;message after lost arbitration
+CHK;I3C-CT-REQ-141;PASS;TC_T61_ibi_arbitration;request repeated
+CHK;I3C-CT-REQ-141;PASS;TC_T61_ibi_arbitration;lower address wins
+CHK;I3C-CT-REQ-141;PASS;TC_T61_ibi_arbitration;loser repeats
+CHK;I3C-CT-REQ-144;PASS;TC_T61_ibi_arbitration;no request while disabled
+CHK;I3C-CT-REQ-144;PASS;TC_T61_ibi_arbitration;no arbitration while disabled
+CHK;I3C-CT-REQ-144;PASS;TC_T61_ibi_arbitration;request after ENEC
+CHK;I3C-CT-REQ-140;PASS;TC_T61_ibi_arbitration;withdrawn request leaves a clean START
+CHK;I3C-CT-REQ-140;PASS;TC_T61_ibi_arbitration;bus usable after a withdrawn request
+TC;TC_T70_hot_join;2166935000000 fs
+CHK;I3C-CT-REQ-145;PASS;TC_T70_hot_join;address 02 and W
+CHK;I3C-CT-REQ-145;PASS;TC_T70_hot_join;waits for the idle bus
+CHK;I3C-CT-REQ-145;PASS;TC_T70_hot_join;refusal reported
+CHK;I3C-CT-REQ-145;PASS;TC_T70_hot_join;HJ_DONE flag
+CHK;I3C-CT-REQ-145;PASS;TC_T70_hot_join;request cleared
+CHK;I3C-CT-REQ-146;PASS;TC_T70_hot_join;no Hot-Join while disabled
+CHK;I3C-CT-REQ-145;PASS;TC_T70_hot_join;joins at a START of the controller
+CHK;I3C-CT-REQ-145;PASS;TC_T70_hot_join;acceptance reported
+TC;TC_T71_corner_cases;2753205000000 fs
+CHK;I3C-CT-REQ-113;PASS;TC_T71_corner_cases;GET to the static address refused
+CHK;I3C-CT-REQ-140;PASS;TC_T71_corner_cases;no request without a dynamic address
+CHK;I3C-CT-REQ-126;PASS;TC_T71_corner_cases;SETDASA with address 01 ignored
+CHK;I3C-CT-REQ-126;PASS;TC_T71_corner_cases;SETDASA with address 02 ignored
+CHK;I3C-CT-REQ-122;PASS;TC_T71_corner_cases;surplus SETDASA byte ignored
+CHK;I3C-CT-REQ-139;PASS;TC_T71_corner_cases;GETMXDS with a defining byte refused
+CHK;I3C-CT-REQ-145;PASS;TC_T71_corner_cases;no Hot-Join with a dynamic address
+CHK;I3C-CT-REQ-008;PASS;TC_T71_corner_cases;bus usable after a lone SCL pulse
+CHK;I3C-CT-REQ-160;PASS;TC_T71_corner_cases;START request stays
+CHK;I3C-CT-REQ-160;PASS;TC_T71_corner_cases;request header stays
+CHK;I3C-CT-REQ-160;PASS;TC_T71_corner_cases;header complete after the pause
+CHK;I3C-CT-REQ-160;PASS;TC_T71_corner_cases;request done, no STALL flag
+CHK;I3C-CT-REQ-142;PASS;TC_T71_corner_cases;full payload after a GET CCC
+CHK;I3C-CT-REQ-142;PASS;TC_T71_corner_cases;IBI limit 0 and a length above the generic
+CHK;I3C-CT-REQ-404;PASS;TC_T71_corner_cases;error while the counter is full
+CHK;I3C-CT-REQ-404;PASS;TC_T71_corner_cases;full counter read
+CHK;I3C-CT-REQ-404;PASS;TC_T71_corner_cases;full counter does not wrap
+TC;TC_T80_state_upset;3522715000000 fs
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 00 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 03 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 05 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 06 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 09 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 0A recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 0C recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 0F recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 11 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 12 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 14 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 17 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 18 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 1B recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 1D recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 1E recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 20 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 21 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 22 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 23 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 24 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 25 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 26 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 27 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 28 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 29 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 2A recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 2B recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 2C recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 2D recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 2E recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 2F recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 30 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 31 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 32 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 33 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 34 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 35 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 36 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 37 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 38 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 39 recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 3A recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 3B recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 3C recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 3D recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 3E recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;illegal state 3F recovered
+CHK;I3C-CT-REQ-400;PASS;TC_T80_state_upset;address survives
+TC;TC_T81_reset_during_transfer;3688225000000 fs
+CHK;I3C-CT-REQ-002;PASS;TC_T81_reset_during_transfer;driving before reset
+CHK;I3C-CT-REQ-002;PASS;TC_T81_reset_during_transfer;SDA released without a clock edge
+CHK;I3C-CT-REQ-309;PASS;TC_T81_reset_during_transfer;SDA released by disable
+SUM;tb_target;492;0

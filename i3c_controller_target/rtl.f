@@ -1,0 +1,15 @@
+rtl/i3c_pkg.vhd
+rtl/i3c_rst_sync.vhd
+rtl/i3c_fifo.vhd
+rtl/i3c_bus_mon.vhd
+rtl/i3c_target_ccc.vhd
+rtl/i3c_target_core.vhd
+rtl/i3c_ctrl_bit.vhd
+rtl/i3c_controller_core.vhd
+rtl/i3c_axil_slave.vhd
+rtl/i3c_target_regs.vhd
+rtl/i3c_controller_regs.vhd
+rtl/i3c_target_axil.vhd
+rtl/i3c_target_apb.vhd
+rtl/i3c_controller_axil.vhd
+rtl/i3c_controller_apb.vhd

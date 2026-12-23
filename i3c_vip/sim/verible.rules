@@ -1,0 +1,27 @@
+################################################################################
+# Project      : I3C VIP
+# File         : verible.rules
+# Author       : Mikail Demirtaş
+# Created      : 2026-12-22
+# Copyright    : (c) 2026 Mikail Demirtaş. All rights reserved.
+# License      : Evaluation license, see LICENSE.md
+# Description  : Lint rules for verible-verilog-lint. The User Guide and the
+#                coding standard describe the base style and the deviations.
+#                Usage: verible-verilog-lint --rules_config
+#                sim/verible.rules <files>
+################################################################################
+# Version  Date        Author               Change
+# 1.0.0    2026-12-22  Mikail Demirtaş      First release
+################################################################################
+
+# Constants of the package keep the upper-case I3C_ prefix, like UVM constants.
+parameter-name-style=localparam_style:CamelCase|ALL_CAPS;parameter_style:CamelCase|ALL_CAPS
+
+# `uvm_warning is used for configuration findings that do not stop a test.
+-forbidden-macro
+
+# On/off switches such as +WAVES carry no value.
+-plusarg-assignment
+
+# Lines of 100 characters at most.
+line-length=length:100

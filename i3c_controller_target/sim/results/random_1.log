@@ -1,0 +1,10 @@
+TC;TC_R01_random_traffic_seed_1;0 fs
+CHK;I3C-CT-REQ-211;PASS;TC_R01_random_traffic_seed_1;three targets joined on unrelated clocks
+CHK;I3C-CT-REQ-005;PASS;TC_R01_random_traffic_seed_1;every random command succeeds
+CHK;I3C-CT-REQ-104;PASS;TC_R01_random_traffic_seed_1;random write payloads intact
+CHK;I3C-CT-REQ-105;PASS;TC_R01_random_traffic_seed_1;random read payloads intact
+CHK;I3C-CT-REQ-217;PASS;TC_R01_random_traffic_seed_1;random interrupts intact: 302
+CHK;I3C-CT-REQ-218;PASS;TC_R01_random_traffic_seed_1;every accepted interrupt delivered once
+TC;TC_R02_noise_recovery_seed_1;5840807500000 fs
+CHK;I3C-CT-REQ-405;PASS;TC_R02_noise_recovery_seed_1;bus recovered after every noise burst, failures 0
+SUM;tb_random;7;0

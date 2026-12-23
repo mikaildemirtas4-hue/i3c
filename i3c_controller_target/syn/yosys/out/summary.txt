@@ -1,0 +1,6 @@
+i3c_controller_apb LUT=1925 FF=806 CARRY4=83 LUTRAM_primitives=30 estimated_LCs=1416
+i3c_controller_axil LUT=1946 FF=842 CARRY4=83 LUTRAM_primitives=30 estimated_LCs=1432
+i3c_controller_core LUT=754 FF=305 CARRY4=37 LUTRAM_primitives=0 estimated_LCs=624
+i3c_target_apb LUT=1114 FF=491 CARRY4=53 LUTRAM_primitives=4 estimated_LCs=820
+i3c_target_axil LUT=1137 FF=527 CARRY4=53 LUTRAM_primitives=4 estimated_LCs=792
+i3c_target_core LUT=873 FF=338 CARRY4=39 LUTRAM_primitives=0 estimated_LCs=593

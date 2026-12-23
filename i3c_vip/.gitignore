@@ -1,0 +1,10 @@
+# Build and simulation output
+build*/
+work/
+results_questa*/
+modelsim.ini
+transcript
+*.wlf
+*.vcd
+__pycache__/
+interop/nxp/nxp_rtl/

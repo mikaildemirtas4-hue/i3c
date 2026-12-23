@@ -1,0 +1,102 @@
+requirement,title,method,design_units,test_cases,checks_passed,checks_failed,runs,status
+I3C-CT-REQ-001,Single clock domain,Analysis,i3c_fifo.vhd i3c_rst_sync.vhd,,0,0,0,see verification report
+I3C-CT-REQ-002,Reset,Test,i3c_controller_core.vhd i3c_ctrl_bit.vhd i3c_rst_sync.vhd i3c_target_core.vhd,TC_C01_reset_and_registers TC_C61_reset_and_disable TC_T01_reset_and_registers TC_T81_reset_during_transfer,19,0,8,PASS
+I3C-CT-REQ-003,Vendor independence,Inspection,i3c_controller_apb.vhd i3c_controller_axil.vhd i3c_pkg.vhd i3c_rst_sync.vhd i3c_target_apb.vhd i3c_target_axil.vhd,,0,0,0,see verification report
+I3C-CT-REQ-004,Input synchronization,Inspection,i3c_bus_mon.vhd i3c_controller_core.vhd,,0,0,0,see verification report
+I3C-CT-REQ-005,Operating speed,Test and Analysis,i3c_controller_core.vhd i3c_ctrl_bit.vhd i3c_target_core.vhd,TC_R01_random_traffic TC_T21_write_burst,411,0,7,PASS
+I3C-CT-REQ-006,Configuration by generics,Test,i3c_controller_apb.vhd i3c_controller_axil.vhd i3c_controller_regs.vhd i3c_fifo.vhd i3c_target_apb.vhd i3c_target_axil.vhd i3c_target_regs.vhd,TC_T01_reset_and_registers TC_T90_minimum_features,25,0,5,PASS
+I3C-CT-REQ-007,Synthesis cleanliness,Analysis,i3c_controller_apb.vhd i3c_controller_axil.vhd i3c_target_apb.vhd i3c_target_axil.vhd,,0,0,0,see verification report
+I3C-CT-REQ-008,Bus conditions,Test,i3c_bus_mon.vhd i3c_target_core.vhd,TC_T11_entdaa_errors TC_T71_corner_cases,8,0,4,PASS
+I3C-CT-REQ-009,Spike filter,Test,i3c_bus_mon.vhd i3c_target_core.vhd,TC_T04_spike_filter,6,0,2,PASS
+I3C-CT-REQ-100,Broadcast header,Test,i3c_target_core.vhd,TC_T20_private_write,4,0,4,PASS
+I3C-CT-REQ-101,I2C write,Test,i3c_target_core.vhd,TC_T03_legacy_i2c TC_T06_reduced_i2c_off,12,0,4,PASS
+I3C-CT-REQ-102,I2C read,Test,i3c_target_core.vhd,TC_T03_legacy_i2c,10,0,2,PASS
+I3C-CT-REQ-103,Static address release,Test,i3c_target_core.vhd,TC_T12_static_assignment,4,0,4,PASS
+I3C-CT-REQ-104,Private write,Test,i3c_target_core.vhd,TC_R01_random_traffic TC_T20_private_write,51,0,7,PASS
+I3C-CT-REQ-105,Private read,Test,i3c_target_core.vhd,TC_R01_random_traffic TC_T30_private_read TC_T90_minimum_features,20,0,8,PASS
+I3C-CT-REQ-106,End of read by target,Test,i3c_target_core.vhd,TC_T30_private_read,8,0,4,PASS
+I3C-CT-REQ-107,Read abort,Test,i3c_target_core.vhd,TC_T30_private_read,20,0,4,PASS
+I3C-CT-REQ-108,Read without data,Test,i3c_target_core.vhd,TC_T03_legacy_i2c TC_T30_private_read,6,0,4,PASS
+I3C-CT-REQ-109,Write without room,Test,i3c_target_core.vhd i3c_target_regs.vhd,TC_T05_i2c_backpressure TC_T22_write_errors,78,0,4,PASS
+I3C-CT-REQ-110,Maximum write length,Test,i3c_target_core.vhd,TC_T22_write_errors TC_T32_no_limit,52,0,4,PASS
+I3C-CT-REQ-111,Maximum read length,Test,i3c_target_core.vhd,TC_T30_private_read TC_T32_no_limit,16,0,4,PASS
+I3C-CT-REQ-112,SDA handover,Test,i3c_target_core.vhd,TC_T20_private_write,8,0,4,PASS
+I3C-CT-REQ-113,Foreign traffic,Test,i3c_target_core.vhd,TC_T03_legacy_i2c TC_T20_private_write TC_T71_corner_cases,14,0,4,PASS
+I3C-CT-REQ-120,ENTDAA,Test,i3c_target_ccc.vhd i3c_target_core.vhd,TC_T10_entdaa TC_T11_entdaa_errors TC_T90_minimum_features,33,0,5,PASS
+I3C-CT-REQ-121,ENTDAA arbitration,Test,i3c_target_core.vhd,TC_T10_entdaa,12,0,4,PASS
+I3C-CT-REQ-122,SETDASA,Test,i3c_target_ccc.vhd,TC_T12_static_assignment TC_T71_corner_cases,20,0,4,PASS
+I3C-CT-REQ-123,SETAASA,Test,i3c_target_ccc.vhd,TC_T12_static_assignment TC_T90_minimum_features,9,0,5,PASS
+I3C-CT-REQ-124,SETNEWDA,Test,i3c_target_ccc.vhd,TC_T12_static_assignment,4,0,4,PASS
+I3C-CT-REQ-125,RSTDAA,Test,i3c_target_ccc.vhd,TC_T11_entdaa_errors,8,0,4,PASS
+I3C-CT-REQ-126,Reserved addresses,Test,i3c_pkg.vhd i3c_target_ccc.vhd i3c_target_core.vhd,TC_T11_entdaa_errors TC_T12_static_assignment TC_T71_corner_cases,20,0,4,PASS
+I3C-CT-REQ-130,Event control,Test,i3c_target_ccc.vhd,TC_T41_events,28,0,4,PASS
+I3C-CT-REQ-131,Activity states,Test,i3c_target_ccc.vhd,TC_T40_get_ccc,32,0,4,PASS
+I3C-CT-REQ-132,Maximum write length CCCs,Test,i3c_target_ccc.vhd,TC_T40_get_ccc,16,0,4,PASS
+I3C-CT-REQ-133,Maximum read length CCCs,Test,i3c_target_ccc.vhd,TC_T40_get_ccc,16,0,4,PASS
+I3C-CT-REQ-134,Identity CCCs,Test,i3c_target_ccc.vhd,TC_T40_get_ccc,24,0,4,PASS
+I3C-CT-REQ-135,GETSTATUS,Test,i3c_target_ccc.vhd,TC_T40_get_ccc TC_T42_ccc_errors,12,0,4,PASS
+I3C-CT-REQ-136,GETMXDS,Test,i3c_target_ccc.vhd,TC_T40_get_ccc,4,0,4,PASS
+I3C-CT-REQ-137,GETCAPS,Test,i3c_target_ccc.vhd,TC_T40_get_ccc,4,0,4,PASS
+I3C-CT-REQ-138,RSTACT,Test,i3c_target_ccc.vhd,TC_T50_target_reset,32,0,4,PASS
+I3C-CT-REQ-139,Unsupported CCCs,Test,i3c_target_ccc.vhd i3c_target_core.vhd,TC_T40_get_ccc TC_T71_corner_cases,20,0,4,PASS
+I3C-CT-REQ-140,IBI request,Test,i3c_bus_mon.vhd i3c_target_core.vhd,TC_T60_ibi TC_T61_ibi_arbitration TC_T71_corner_cases,20,0,4,PASS
+I3C-CT-REQ-141,IBI arbitration,Test,i3c_target_core.vhd,TC_T61_ibi_arbitration,24,0,4,PASS
+I3C-CT-REQ-142,IBI payload,Test,i3c_target_core.vhd,TC_T60_ibi TC_T71_corner_cases,38,0,4,PASS
+I3C-CT-REQ-143,IBI refusal,Test,i3c_target_core.vhd i3c_target_regs.vhd,TC_T60_ibi,8,0,4,PASS
+I3C-CT-REQ-144,IBI disabled,Test,i3c_target_core.vhd,TC_T61_ibi_arbitration,12,0,4,PASS
+I3C-CT-REQ-145,Hot-Join,Test,i3c_bus_mon.vhd i3c_target_core.vhd,TC_T70_hot_join TC_T71_corner_cases,20,0,4,PASS
+I3C-CT-REQ-146,Hot-Join disabled,Test,i3c_target_core.vhd,TC_T70_hot_join,2,0,2,PASS
+I3C-CT-REQ-150,Error TE0,Test,i3c_pkg.vhd i3c_target_core.vhd,TC_T42_ccc_errors,128,0,4,PASS
+I3C-CT-REQ-151,Error TE1,Test,i3c_target_core.vhd,TC_T42_ccc_errors,20,0,4,PASS
+I3C-CT-REQ-152,Error TE2,Test,i3c_target_core.vhd,TC_T22_write_errors TC_T42_ccc_errors,24,0,4,PASS
+I3C-CT-REQ-153,Error TE3,Test,i3c_target_core.vhd,TC_T11_entdaa_errors,12,0,4,PASS
+I3C-CT-REQ-154,Error TE4,Test,i3c_target_core.vhd,TC_T11_entdaa_errors,24,0,4,PASS
+I3C-CT-REQ-155,Error TE5,Test,i3c_target_core.vhd,TC_T42_ccc_errors,16,0,4,PASS
+I3C-CT-REQ-156,Error TE6,Test,i3c_target_core.vhd,TC_T31_read_stall_and_monitor,4,0,2,PASS
+I3C-CT-REQ-157,Quiet bus recovery,Test,i3c_bus_mon.vhd i3c_target_core.vhd,TC_T42_ccc_errors,8,0,4,PASS
+I3C-CT-REQ-158,HDR tolerance,Test,i3c_bus_mon.vhd i3c_target_core.vhd,TC_T42_ccc_errors,16,0,4,PASS
+I3C-CT-REQ-159,Target Reset,Test,i3c_bus_mon.vhd i3c_target_ccc.vhd,TC_T50_target_reset,36,0,4,PASS
+I3C-CT-REQ-160,Stalled clock,Test,i3c_bus_mon.vhd i3c_target_core.vhd,TC_T31_read_stall_and_monitor TC_T60_ibi TC_T71_corner_cases,32,0,4,PASS
+I3C-CT-REQ-200,Programmable timing,Test,i3c_controller_regs.vhd i3c_ctrl_bit.vhd,TC_C01_reset_and_registers TC_C10_private_write TC_C11_timing_registers,39,0,3,PASS
+I3C-CT-REQ-201,Bus drive,Test and Inspection,i3c_controller_core.vhd i3c_ctrl_bit.vhd,TC_C52_bus_drive,6,0,3,PASS
+I3C-CT-REQ-202,Private write,Test,i3c_controller_core.vhd,TC_C10_private_write,15,0,3,PASS
+I3C-CT-REQ-203,Private read,Test,i3c_controller_core.vhd,TC_C12_private_read,15,0,3,PASS
+I3C-CT-REQ-204,Read length,Test,i3c_controller_core.vhd i3c_ctrl_bit.vhd,TC_C12_private_read,18,0,3,PASS
+I3C-CT-REQ-205,Short read,Test,i3c_controller_core.vhd,TC_C12_private_read TC_C53_corner_cases,18,0,3,PASS
+I3C-CT-REQ-206,Refused address,Test,i3c_controller_core.vhd,TC_C13_refusals TC_C20_ccc TC_C30_legacy_i2c TC_C53_corner_cases,21,0,3,PASS
+I3C-CT-REQ-207,No answer to 7E,Test,i3c_controller_core.vhd,TC_C02_no_answer,9,0,3,PASS
+I3C-CT-REQ-208,Broadcast CCC,Test,i3c_controller_core.vhd,TC_C03_entdaa TC_C20_ccc TC_C53_corner_cases,39,0,3,PASS
+I3C-CT-REQ-209,Direct CCC,Test,i3c_controller_core.vhd,TC_C20_ccc,27,0,3,PASS
+I3C-CT-REQ-210,Defining byte,Test,i3c_controller_core.vhd,TC_C20_ccc,9,0,3,PASS
+I3C-CT-REQ-211,ENTDAA,Test,i3c_controller_core.vhd i3c_controller_regs.vhd,TC_C03_entdaa TC_C53_corner_cases TC_R01_random_traffic,54,0,6,PASS
+I3C-CT-REQ-212,ENTDAA refusal,Test,i3c_controller_core.vhd,TC_C03_entdaa,12,0,3,PASS
+I3C-CT-REQ-213,ENTDAA address supply,Test,i3c_controller_core.vhd i3c_controller_regs.vhd,TC_C03_entdaa TC_C10_private_write TC_C11_timing_registers TC_C21_hdr_exit TC_C40_ibi TC_C50_stalls TC_C53_corner_cases TC_C61_reset_and_disable,45,0,3,PASS
+I3C-CT-REQ-214,I2C write,Test,i3c_controller_core.vhd,TC_C30_legacy_i2c TC_C53_corner_cases,27,0,3,PASS
+I3C-CT-REQ-215,I2C read,Test,i3c_controller_core.vhd,TC_C30_legacy_i2c,15,0,3,PASS
+I3C-CT-REQ-216,I2C data refusal,Test,i3c_controller_core.vhd,TC_C30_legacy_i2c,6,0,3,PASS
+I3C-CT-REQ-217,IBI service,Test,i3c_controller_core.vhd i3c_controller_regs.vhd,TC_C40_ibi TC_C41_ibi_arbitration TC_R01_random_traffic,24,0,6,PASS
+I3C-CT-REQ-218,IBI during a command,Test,i3c_controller_core.vhd,TC_C30_legacy_i2c TC_C41_ibi_arbitration TC_R01_random_traffic,33,0,6,PASS
+I3C-CT-REQ-219,IBI refusal,Test,i3c_controller_core.vhd i3c_controller_regs.vhd,TC_C40_ibi TC_C41_ibi_arbitration TC_C42_ibi_overrun TC_C53_corner_cases,18,0,3,PASS
+I3C-CT-REQ-220,IBI payload limit,Test,i3c_controller_core.vhd,TC_C40_ibi TC_C53_corner_cases,18,0,3,PASS
+I3C-CT-REQ-221,Hot-Join,Test,i3c_controller_core.vhd,TC_C43_hot_join,12,0,3,PASS
+I3C-CT-REQ-222,HDR Exit Pattern,Test,i3c_controller_core.vhd i3c_ctrl_bit.vhd,TC_C21_hdr_exit,21,0,3,PASS
+I3C-CT-REQ-223,Target Reset Pattern,Test,i3c_controller_core.vhd i3c_ctrl_bit.vhd,TC_C20_ccc,15,0,3,PASS
+I3C-CT-REQ-224,Host stall,Test,i3c_controller_core.vhd,TC_C42_ibi_overrun TC_C50_stalls,33,0,3,PASS
+I3C-CT-REQ-225,Kept bus,Test,i3c_controller_core.vhd,TC_C51_bus_hold TC_C53_corner_cases,24,0,3,PASS
+I3C-CT-REQ-226,Invalid commands,Test,i3c_controller_core.vhd,TC_C13_refusals TC_C51_bus_hold,18,0,3,PASS
+I3C-CT-REQ-227,First header,Test,i3c_controller_core.vhd,TC_C02_no_answer TC_C03_entdaa TC_C43_hot_join,9,0,3,PASS
+I3C-CT-REQ-300,AXI4-Lite,Test,i3c_axil_slave.vhd i3c_controller_axil.vhd i3c_controller_regs.vhd i3c_target_axil.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_H01_axi_strobes TC_H02_axi_write_waits TC_H03_axi_read_waits TC_H04_axi_read_and_write TC_T01_reset_and_registers,90,0,9,PASS
+I3C-CT-REQ-301,APB,Test,i3c_controller_apb.vhd i3c_controller_regs.vhd i3c_target_apb.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_H10_apb_two_slaves TC_T01_reset_and_registers,27,0,4,PASS
+I3C-CT-REQ-302,Illegal access,Test,i3c_axil_slave.vhd i3c_controller_regs.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_H03_axi_read_waits TC_H10_apb_two_slaves TC_T01_reset_and_registers,110,0,9,PASS
+I3C-CT-REQ-303,Partial write,Test,i3c_axil_slave.vhd,TC_C01_reset_and_registers TC_H01_axi_strobes TC_T01_reset_and_registers,70,0,6,PASS
+I3C-CT-REQ-304,Interrupts,Test,i3c_controller_regs.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_C02_no_answer TC_C03_entdaa TC_C40_ibi TC_C53_corner_cases TC_T01_reset_and_registers TC_T03_legacy_i2c TC_T60_ibi,35,0,8,PASS
+I3C-CT-REQ-305,Full FIFOs,Test,i3c_controller_regs.vhd i3c_fifo.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_C50_stalls TC_C53_corner_cases TC_H20_fifo TC_T01_reset_and_registers,277,0,9,PASS
+I3C-CT-REQ-306,Empty FIFOs,Test,i3c_controller_regs.vhd i3c_fifo.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_H20_fifo TC_T01_reset_and_registers,25,0,9,PASS
+I3C-CT-REQ-307,FIFO flush,Test,i3c_controller_regs.vhd i3c_fifo.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_C12_private_read TC_C41_ibi_arbitration TC_H20_fifo TC_T01_reset_and_registers TC_T05_i2c_backpressure,17,0,9,PASS
+I3C-CT-REQ-308,Identification,Test,i3c_controller_regs.vhd i3c_pkg.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_T01_reset_and_registers,16,0,8,PASS
+I3C-CT-REQ-309,Enable,Test,i3c_controller_core.vhd i3c_controller_regs.vhd i3c_ctrl_bit.vhd i3c_target_core.vhd i3c_target_regs.vhd,TC_C01_reset_and_registers TC_C61_reset_and_disable TC_T01_reset_and_registers TC_T02_disabled TC_T81_reset_during_transfer,590,0,8,PASS
+I3C-CT-REQ-400,Target state upset,Test,i3c_target_core.vhd,TC_T80_state_upset,196,0,4,PASS
+I3C-CT-REQ-401,Controller state upset,Test,i3c_controller_core.vhd,TC_C60_state_upset,219,0,3,PASS
+I3C-CT-REQ-402,Bit engine state upset,Test,i3c_ctrl_bit.vhd,TC_C60_state_upset,57,0,3,PASS
+I3C-CT-REQ-404,Error counter,Test,i3c_target_regs.vhd,TC_T22_write_errors TC_T71_corner_cases,20,0,4,PASS
+I3C-CT-REQ-405,Recovery from noise,Test,i3c_controller_core.vhd i3c_target_core.vhd,TC_R02_noise_recovery,3,0,3,PASS

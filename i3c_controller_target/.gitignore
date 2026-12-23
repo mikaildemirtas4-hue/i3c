@@ -1,0 +1,7 @@
+# Simulator and tool outputs
+/sim/results_questa/
+/sim/questa/work_q/
+/modelsim.ini
+/transcript
+__pycache__/
+*.jou

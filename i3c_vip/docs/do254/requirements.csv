@@ -1,0 +1,65 @@
+id,title,text,verification_method
+I3C-VIP-REQ-001,Agents,"The VIP shall provide a controller agent, target agents and a passive monitor that operate together in one UVM environment.",test
+I3C-VIP-REQ-002,Several targets,The VIP shall support several target agents on one bus.,test
+I3C-VIP-REQ-003,Passive decoding,"The monitor shall decode private, CCC, I2C and in-band interrupt segments from SCL and SDA only, with their data and START/STOP boundaries.",test
+I3C-VIP-REQ-004,Bus attachment,Every attachment shall use separate value and enable signals for SCL and SDA; inout pads shall be supported through a separate adapter.,analysis
+I3C-VIP-REQ-005,Address snooping,"The monitor shall learn dynamic addresses and device identity from address assignment on the bus, without prior configuration.",test
+I3C-VIP-REQ-006,Portability,"The source shall use only IEEE 1800 SystemVerilog and the UVM class library, without simulator-specific system tasks or DPI code.",analysis
+I3C-VIP-REQ-007,Questa,The package shall compile and pass its self-test on Questa.,"open: partly, passed except i3c_constraint_test and covergroups"
+I3C-VIP-REQ-008,Role switching,Controller role handoff (GETACCCR) shall be supported.,not implemented in this release
+I3C-VIP-REQ-009,HDR data modes,"HDR-DDR, HDR-TSP, HDR-TSL and HDR-BT transfers shall be supported.",not implemented in this release
+I3C-VIP-REQ-010,Private write,The controller shall perform SDR private writes and the target shall store the data.,test
+I3C-VIP-REQ-011,Target ends a read,The target shall be able to end a private read with T = 0 and the controller shall report it.,test
+I3C-VIP-REQ-012,Controller ends a read,The controller shall be able to end a private read during T = 1 with a Repeated START.,test
+I3C-VIP-REQ-013,Combined frames,"Several segments, targets and directions shall be possible in one frame, joined by Repeated START, also across items.",test
+I3C-VIP-REQ-014,Optional broadcast header,A private write shall be possible with and without a leading 7'h7E/W header.,test
+I3C-VIP-REQ-015,Write parity,"Write data shall carry odd parity in the T-bit, checked by target and monitor.",test
+I3C-VIP-REQ-016,Maximum read length,The target shall end a read at its maximum read length (MRL).,test
+I3C-VIP-REQ-017,Address NACK,The controller shall report a refused or absent address.,test
+I3C-VIP-REQ-018,Clock rate,"The SDR clock shall be configurable, verified from 0.5 MHz to 12.9 MHz.",test
+I3C-VIP-REQ-020,I2C transfers,Legacy I2C writes and reads to a static address shall be supported by controller and target.,test
+I3C-VIP-REQ-021,I2C after 7'h7E,I2C transfers shall be possible after a 7'h7E/W header.,test
+I3C-VIP-REQ-022,I2C speeds,I2C fast mode and fast mode plus timing shall be supported.,test
+I3C-VIP-REQ-023,Clock stretching,The controller shall tolerate clock stretching by an I2C target.,test
+I3C-VIP-REQ-024,Data NACK,The controller shall stop an I2C write at a refused data byte and report the number of bytes sent.,test
+I3C-VIP-REQ-030,Broadcast CCC,"Broadcast CCCs shall be sent, decoded and executed by the target model.",test
+I3C-VIP-REQ-031,Direct SET CCC,Direct SET CCCs shall change only the addressed target.,test
+I3C-VIP-REQ-032,Direct GET CCC,Direct GET CCCs shall return the configured or programmed device data.,test
+I3C-VIP-REQ-033,Defining byte,Direct CCCs with a defining byte shall be supported.,test
+I3C-VIP-REQ-034,Multi-target CCC,One direct CCC shall be able to address several targets in one frame.,test
+I3C-VIP-REQ-035,Unsupported CCC,A target shall refuse a direct CCC that it does not support.,test
+I3C-VIP-REQ-040,ENTDAA,"ENTDAA shall assign addresses in the arbitration order of PID, BCR and DCR.",test
+I3C-VIP-REQ-041,SETDASA,SETDASA shall assign a dynamic address to one static address.,test
+I3C-VIP-REQ-042,SETAASA,"SETAASA shall make static addresses dynamic, for targets that have one and are not addressed yet.",test
+I3C-VIP-REQ-043,SETNEWDA,SETNEWDA shall change a dynamic address; the old address shall no longer respond.,test
+I3C-VIP-REQ-044,RSTDAA,Broadcast RSTDAA shall remove all dynamic addresses.,test
+I3C-VIP-REQ-045,Address parity retry,A target shall refuse an address with wrong parity and take part in the next round.,test
+I3C-VIP-REQ-050,IBI with payload,A target shall raise an in-band interrupt with a mandatory data byte and further payload within its limit.,test
+I3C-VIP-REQ-051,IBI without payload,A target without BCR[2] shall raise an in-band interrupt without payload.,test
+I3C-VIP-REQ-052,IBI refused,A refused in-band interrupt shall be retried up to a configurable limit.,test
+I3C-VIP-REQ-053,IBI disabled,DISEC shall stop and ENEC shall restore in-band interrupts.,test
+I3C-VIP-REQ-054,IBI arbitration,"When two targets request at once, the lower address shall be served first.",test
+I3C-VIP-REQ-055,Hot-join,A target without address shall request hot-join after bus idle and receive an address by ENTDAA; it shall respect DISEC.,test
+I3C-VIP-REQ-056,Request in a controller START,A target shall be able to join the arbitration of a START issued by the controller.,test
+I3C-VIP-REQ-060,TE0,"The target shall detect every single-bit error of 7'h7E/W and 7'h7E/R outside ENTDAA, and ignore the bus until HDR exit.",test
+I3C-VIP-REQ-061,TE1,"The target shall detect wrong CCC code parity, not execute the CCC, and ignore the bus until HDR exit.",test
+I3C-VIP-REQ-062,TE2,"The target shall detect wrong write data parity, drop the byte and the rest of the segment, and report it in GETSTATUS.",test
+I3C-VIP-REQ-063,TE3,The target shall detect wrong parity of an assigned address.,test
+I3C-VIP-REQ-064,TE4,The target shall detect a wrong header in an ENTDAA round.,test
+I3C-VIP-REQ-065,TE5,The target shall refuse a direct CCC with the wrong R/W bit.,test
+I3C-VIP-REQ-066,HDR exit pattern,"The controller shall generate and the target recognize the HDR exit pattern, in HDR mode and in SDR mode.",test
+I3C-VIP-REQ-067,HDR mode ignored,A target shall ignore the bus between ENTHDR and HDR exit.,test
+I3C-VIP-REQ-068,Target reset,"The target reset pattern shall act according to RSTACT, with escalation of repeated default resets.",test
+I3C-VIP-REQ-070,Timing rules,Every timing rule of the checker shall report a seeded violation.,test
+I3C-VIP-REQ-071,Protocol rules,"Every protocol rule of the checker, except REQ-074, shall report a seeded violation.",test
+I3C-VIP-REQ-072,Rule control,Each rule shall have an enable and a severity.,test
+I3C-VIP-REQ-073,Announced violations,An announced violation shall not be an error; an announced violation that does not occur shall be one.,test
+I3C-VIP-REQ-074,Unknown levels,Rule I3C_BUS_UNKNOWN shall report X or Z on the bus.,test
+I3C-VIP-REQ-080,Scoreboard views,"The scoreboard shall compare controller, monitor and target views of each frame and report a difference.",test
+I3C-VIP-REQ-081,Identity checks,The scoreboard shall compare identity and limit registers with the configuration and report a difference.,test
+I3C-VIP-REQ-082,Register contents,The scoreboard shall compare register reads with earlier writes and report a difference.,test
+I3C-VIP-REQ-085,Functional coverage,Functional coverage shall be sampled from decoded bus segments only.,test
+I3C-VIP-REQ-086,Register layer,A UVM register adapter shall support I3C and I2C access and report a failed access.,test
+I3C-VIP-REQ-087,Reset pin,The target model shall return to its power-up state on asynchronous reset in the middle of a transfer.,test
+I3C-VIP-REQ-088,Random traffic,"Constrained random legal traffic with concurrent in-band interrupts shall run without checker or scoreboard errors, reproducibly by seed.",test
+I3C-VIP-REQ-089,Randomized sequences,"The random fields of the private transfer sequences shall be constrained to legal values, and a test shall be able to add constraints.",test

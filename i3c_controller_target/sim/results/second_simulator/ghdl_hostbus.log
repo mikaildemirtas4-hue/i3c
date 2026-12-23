@@ -1,0 +1,159 @@
+TC;TC_H01_axi_strobes;146000000 fs
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 0
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 0
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 1
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 1
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 2
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 2
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 3
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 3
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 4
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 4
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 5
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 5
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 6
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 6
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 7
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 7
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 8
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 8
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 9
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 9
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes A
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes A
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes B
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes B
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes C
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes C
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes D
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes D
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes E
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes E
+CHK;I3C-CT-REQ-300;PASS;TC_H01_axi_strobes;full write accepted
+CHK;I3C-CT-REQ-300;PASS;TC_H01_axi_strobes;full write stored
+TC;TC_H02_axi_write_waits;806000000 fs
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;address alone is not taken
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;read passes a waiting write response
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write taken after the response
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;second response
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;both writes carried out in order
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;data alone is not taken
+TC;TC_H03_axi_read_waits;986000000 fs
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;next read taken after the response
+CHK;I3C-CT-REQ-302;PASS;TC_H03_axi_read_waits;read of an unmapped address refused
+TC;TC_H04_axi_read_and_write;1066000000 fs
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;write goes first
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;read follows one clock later
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;read returns the new value
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;both responses taken together
+TC;TC_H01_axi_strobes;1096000000 fs
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 0
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 0
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 1
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 1
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 2
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 2
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 3
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 3
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 4
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 4
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 5
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 5
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 6
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 6
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 7
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 7
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 8
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 8
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes 9
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes 9
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes A
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes A
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes B
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes B
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes C
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes C
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes D
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes D
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write refused, strobes E
+CHK;I3C-CT-REQ-303;PASS;TC_H01_axi_strobes;partial write has no effect, strobes E
+CHK;I3C-CT-REQ-300;PASS;TC_H01_axi_strobes;full write accepted
+CHK;I3C-CT-REQ-300;PASS;TC_H01_axi_strobes;full write stored
+TC;TC_H02_axi_write_waits;1756000000 fs
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;address alone is not taken
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write waits while a response is pending
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;read passes a waiting write response
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;next write taken after the response
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;second response
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;both writes carried out in order
+CHK;I3C-CT-REQ-300;PASS;TC_H02_axi_write_waits;data alone is not taken
+TC;TC_H03_axi_read_waits;1936000000 fs
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;read data stable until taken
+CHK;I3C-CT-REQ-300;PASS;TC_H03_axi_read_waits;next read taken after the response
+CHK;I3C-CT-REQ-302;PASS;TC_H03_axi_read_waits;read of an unmapped address refused
+TC;TC_H04_axi_read_and_write;2016000000 fs
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;write goes first
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;read follows one clock later
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;read returns the new value
+CHK;I3C-CT-REQ-300;PASS;TC_H04_axi_read_and_write;both responses taken together
+TC;TC_H10_apb_two_slaves;2046000000 fs
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;write accepted
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;write accepted
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;access reaches only the selected slave
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-302;PASS;TC_H10_apb_two_slaves;write to a read-only register refused
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-302;PASS;TC_H10_apb_two_slaves;read of an unmapped address refused
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-302;PASS;TC_H10_apb_two_slaves;write to an unmapped address refused
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;access reaches only the selected slave
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-302;PASS;TC_H10_apb_two_slaves;write to a read-only register refused
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-302;PASS;TC_H10_apb_two_slaves;read of an unmapped address refused
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-302;PASS;TC_H10_apb_two_slaves;write to an unmapped address refused
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no write without select and enable
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no wait states
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no error from the slave that is not selected
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no write without select and enable
+CHK;I3C-CT-REQ-301;PASS;TC_H10_apb_two_slaves;no wait states
+TC;TC_H20_fifo;2346000000 fs
+CHK;I3C-CT-REQ-306;PASS;TC_H20_fifo;read from an empty FIFO
+CHK;I3C-CT-REQ-306;PASS;TC_H20_fifo;write and read, empty: only the write counts
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write and read, one entry
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write and read, two entries
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write, now full
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write to a full FIFO dropped
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write and read, full: only the read counts
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;read
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;read
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;last read
+CHK;I3C-CT-REQ-305;PASS;TC_H20_fifo;write
+CHK;I3C-CT-REQ-307;PASS;TC_H20_fifo;flush wins over a write
+SUM;tb_hostbus;148;0
